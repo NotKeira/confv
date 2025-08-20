@@ -91,6 +91,7 @@ async function showVersion(): Promise<void> {
 
 /**
  * Main entry point for the CLI application.
+ * @async
  */
 async function main(): Promise<void> {
     const args = process.argv.slice(2);
