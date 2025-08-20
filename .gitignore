@@ -1,0 +1,43 @@
+# Build output
+dist/
+*.tsbuildinfo
+
+# Dependencies
+node_modules/
+pnpm-lock.yaml
+
+# Logs
+*.log
+
+# Output of 'npm pack'
+*.tgz
+
+# Environment variables
+.env
+.env.test
+
+# Temporary folders
+tmp/
+temp/
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Debian packaging
+debian/.debhelper/
+debian/files
+debian/*.substvars
+debian/*.log
+debian/tmp/

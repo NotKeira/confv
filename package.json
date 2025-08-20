@@ -1,0 +1,41 @@
+{
+  "name": "confv",
+  "version": "0.1.0",
+  "description": "Zero-dependency configuration file validator with built-in schemas",
+  "main": "dist/index.js",
+  "bin": {
+    "confv": "bin/confv"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "clean": "rm -rf dist/",
+    "prepublishOnly": "pnpm run clean && pnpm run build"
+  },
+  "keywords": [
+    "config",
+    "validation",
+    "cli",
+    "json",
+    "yaml",
+    "toml",
+    "ini",
+    "schema"
+  ],
+  "author": "Keira Hopkins <open-source@keirahopkins.co.uk>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "dist/",
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "packageManager": "pnpm@10.15.0",
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "typescript": "^5.9.2"
+  }
+}
