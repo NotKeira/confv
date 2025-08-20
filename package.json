@@ -2,6 +2,7 @@
   "name": "confv",
   "version": "0.1.0",
   "description": "Zero-dependency configuration file validator with built-in schemas",
+  "type": "module",
   "main": "dist/index.js",
   "bin": {
     "confv": "bin/confv"
